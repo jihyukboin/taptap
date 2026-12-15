@@ -7,7 +7,7 @@ struct MainTabView: View {
                 tabContent("오늘")
             }
             Tab("기록", systemImage: "doc.text") {
-                tabContent("기록")
+                HistoryView()
             }
             Tab("설정", systemImage: "gearshape") {
                 tabContent("설정")
