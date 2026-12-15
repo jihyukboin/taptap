@@ -1,0 +1,393 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07FFC7804BB360ED1BC06206 /* Shared/Brand.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */; };
+		2256EB9D7CCAE19A3BEFBD03 /* Shared/Brand.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */; };
+		48AC500B0EEDA289F27E8B9B /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 97B049D4804F5DB7BFA24C20 /* TapTapCore */; };
+		4904BE9382C7AFCBE7DC6227 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
+		14CD35DBDEBFCDE3A2B5C8F1 /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
+		8F0CDEE7CBA98B6306ED1141 /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2E122A11A1FA72775F3EB80E /* TapTapCore */; };
+		CF735ADBE2A363D79C8F1DE1 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
+		21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
+		CFFF27C96089B93150F3553B /* TapTapWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6B805B3E344990B76B16DDE8 /* TapTapWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D799BAE6088A90139B415FCC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC76E9F0C0006E8F919E0C51 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 733D351C39CF600B57E03251;
+			remoteInfo = TapTapWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		883D0293DBAA6DD28DA48B5D /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				CFFF27C96089B93150F3553B /* TapTapWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6B805B3E344990B76B16DDE8 /* TapTapWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapTapWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADB21F921E40CAB7717F8A6D /* TapTap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapTap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/MainTabView.swift; sourceTree = "<group>"; };
+		03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryView.swift; sourceTree = "<group>"; };
+		D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Shared/Brand.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		44E857D77F56A56E84A7DA35 /* TapTap */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TapTap;
+			sourceTree = "<group>";
+		};
+		8A57B23E1883B8508395014F /* TapTapWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TapTapWatch;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		64378B5622CBC42E830B8E69 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48AC500B0EEDA289F27E8B9B /* TapTapCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8E75A22AB101114C3A88BA0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F0CDEE7CBA98B6306ED1141 /* TapTapCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				44E857D77F56A56E84A7DA35 /* TapTap */,
+				8A57B23E1883B8508395014F /* TapTapWatch */,
+				B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */,
+				03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */,
+				D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B805B3E344990B76B16DDE8 /* TapTapWatch.app */,
+				ADB21F921E40CAB7717F8A6D /* TapTap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		733D351C39CF600B57E03251 /* TapTapWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35D66B6A92FA3D0E8579EB51 /* Build configuration list for PBXNativeTarget "TapTapWatch" */;
+			buildPhases = (
+				3C2A7050FA3FE78B30B232BF /* Sources */,
+				B8E75A22AB101114C3A88BA0 /* Frameworks */,
+				6FC155338151FD95EEB4EC00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8A57B23E1883B8508395014F /* TapTapWatch */,
+			);
+			name = TapTapWatch;
+			packageProductDependencies = (
+				2E122A11A1FA72775F3EB80E /* TapTapCore */,
+			);
+			productName = TapTapWatch;
+			productReference = 6B805B3E344990B76B16DDE8 /* TapTapWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6EB94846B2885B38181C4EE /* TapTap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 47273DAE778BB5AEEE2B4E11 /* Build configuration list for PBXNativeTarget "TapTap" */;
+			buildPhases = (
+				A7A7BA973E69A0493E667337 /* Sources */,
+				64378B5622CBC42E830B8E69 /* Frameworks */,
+				62014102880ED52E5C9CF368 /* Resources */,
+				883D0293DBAA6DD28DA48B5D /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9FAD0C6CD43534327C0AF90 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				44E857D77F56A56E84A7DA35 /* TapTap */,
+			);
+			name = TapTap;
+			packageProductDependencies = (
+				97B049D4804F5DB7BFA24C20 /* TapTapCore */,
+			);
+			productName = TapTap;
+			productReference = ADB21F921E40CAB7717F8A6D /* TapTap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC76E9F0C0006E8F919E0C51 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 128D1971520EF7E0088A5374 /* Build configuration list for PBXProject "TapTap" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			packageReferences = (
+				582681C2EAE02B3F3D399C0C /* XCLocalSwiftPackageReference "Packages/TapTapCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6EB94846B2885B38181C4EE /* TapTap */,
+				733D351C39CF600B57E03251 /* TapTapWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		62014102880ED52E5C9CF368 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07FFC7804BB360ED1BC06206 /* Shared/Brand.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FC155338151FD95EEB4EC00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2256EB9D7CCAE19A3BEFBD03 /* Shared/Brand.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C2A7050FA3FE78B30B232BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4904BE9382C7AFCBE7DC6227 /* Shared/MainTabView.swift in Sources */,
+				14CD35DBDEBFCDE3A2B5C8F1 /* Shared/HistoryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7A7BA973E69A0493E667337 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF735ADBE2A363D79C8F1DE1 /* Shared/MainTabView.swift in Sources */,
+				21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E9FAD0C6CD43534327C0AF90 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 733D351C39CF600B57E03251 /* TapTapWatch */;
+			targetProxy = D799BAE6088A90139B415FCC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03944463A4B62019081821ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TAPTAP_IOS_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		07ECB68C8C0F720F51B00BE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TAPTAP_IOS_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1D8C0C6B1D22EA8C7669B263 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				INFOPLIST_KEY_CFBundleDisplayName = TapTap;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TAPTAP_IOS_BUNDLE_ID = tech.jihyuk.taptap;
+			};
+			name = Release;
+		};
+		4C6EB7A6459F2F8464D6B361 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(TAPTAP_IOS_BUNDLE_ID)";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TAPTAP_IOS_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		75308FBCD655715C85635395 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(TAPTAP_IOS_BUNDLE_ID)";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TAPTAP_IOS_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		BFD315016DE16320F7E2120C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "TapTap(dev)";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				DEVELOPMENT_TEAM = KTGYAM53PK;
+				TAPTAP_IOS_BUNDLE_ID = tech.jihyuk.taptap.dev;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		128D1971520EF7E0088A5374 /* Build configuration list for PBXProject "TapTap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFD315016DE16320F7E2120C /* Debug */,
+				1D8C0C6B1D22EA8C7669B263 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		35D66B6A92FA3D0E8579EB51 /* Build configuration list for PBXNativeTarget "TapTapWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				75308FBCD655715C85635395 /* Debug */,
+				4C6EB7A6459F2F8464D6B361 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		47273DAE778BB5AEEE2B4E11 /* Build configuration list for PBXNativeTarget "TapTap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03944463A4B62019081821ED /* Debug */,
+				07ECB68C8C0F720F51B00BE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		582681C2EAE02B3F3D399C0C /* XCLocalSwiftPackageReference "Packages/TapTapCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TapTapCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2E122A11A1FA72775F3EB80E /* TapTapCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TapTapCore;
+		};
+		97B049D4804F5DB7BFA24C20 /* TapTapCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TapTapCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DC76E9F0C0006E8F919E0C51 /* Project object */;
+}
