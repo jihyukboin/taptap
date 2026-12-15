@@ -1,6 +1,10 @@
 import SwiftUI
 
 struct MainTabView: View {
+    #if os(iOS)
+    @State private var recording = RecordingSession()
+    #endif
+
     var body: some View {
         TabView {
             Tab("오늘", systemImage: "house") {
@@ -13,7 +17,11 @@ struct MainTabView: View {
                 tabContent("설정")
             }
         }
-        #if os(watchOS)
+        #if os(iOS)
+        .tabViewBottomAccessory {
+            RecordingBar(session: recording)
+        }
+        #elseif os(watchOS)
         .tabViewStyle(.page)
         #endif
     }

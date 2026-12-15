@@ -12,9 +12,11 @@
 		48AC500B0EEDA289F27E8B9B /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 97B049D4804F5DB7BFA24C20 /* TapTapCore */; };
 		4904BE9382C7AFCBE7DC6227 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
 		14CD35DBDEBFCDE3A2B5C8F1 /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
+		A45B302EEF3728341D65F5A1 /* Shared/HistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */; };
 		8F0CDEE7CBA98B6306ED1141 /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2E122A11A1FA72775F3EB80E /* TapTapCore */; };
 		CF735ADBE2A363D79C8F1DE1 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
 		21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
+		7B8E4D88C6AB611A43C01ACA /* Shared/HistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */; };
 		CFFF27C96089B93150F3553B /* TapTapWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6B805B3E344990B76B16DDE8 /* TapTapWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -47,6 +49,7 @@
 		ADB21F921E40CAB7717F8A6D /* TapTap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapTap.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/MainTabView.swift; sourceTree = "<group>"; };
 		03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryView.swift; sourceTree = "<group>"; };
+		DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryRecord.swift; sourceTree = "<group>"; };
 		D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Shared/Brand.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -90,6 +93,7 @@
 				8A57B23E1883B8508395014F /* TapTapWatch */,
 				B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */,
 				03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */,
+				DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */,
 				D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */,
 				FBDC4F23F93125BBEEAE800C /* Products */,
 			);
@@ -210,6 +214,7 @@
 			files = (
 				4904BE9382C7AFCBE7DC6227 /* Shared/MainTabView.swift in Sources */,
 				14CD35DBDEBFCDE3A2B5C8F1 /* Shared/HistoryView.swift in Sources */,
+				A45B302EEF3728341D65F5A1 /* Shared/HistoryRecord.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -219,6 +224,7 @@
 			files = (
 				CF735ADBE2A363D79C8F1DE1 /* Shared/MainTabView.swift in Sources */,
 				21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */,
+				7B8E4D88C6AB611A43C01ACA /* Shared/HistoryRecord.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -240,6 +246,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "녹음 버튼을 누르면 음성을 녹음하기 위해 마이크를 사용합니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
@@ -259,6 +266,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "녹음 버튼을 누르면 음성을 녹음하기 위해 마이크를 사용합니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
