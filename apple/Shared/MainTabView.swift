@@ -21,6 +21,7 @@ struct MainTabView: View {
         .tabViewBottomAccessory {
             RecordingBar(session: recording)
         }
+        .environment(recording)
         #elseif os(watchOS)
         .tabViewStyle(.page)
         #endif

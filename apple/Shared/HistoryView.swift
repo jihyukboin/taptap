@@ -59,23 +59,35 @@ private struct HistoryDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
-                #if os(iOS)
-                Text("\(record.date) · \(record.time) · \(record.duration)")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                    .monospacedDigit()
-                #else
-                Text("\(record.date)\n\(record.time) · \(record.duration)")
-                    .font(.caption2)
-                    .foregroundStyle(.secondary)
-                    .monospacedDigit()
-                #endif
+                Group {
+                    #if os(iOS)
+                    Text("\(record.date) · \(record.time) · \(record.duration)")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .monospacedDigit()
+                    #else
+                    Text("\(record.date)\n\(record.time) · \(record.duration)")
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                        .monospacedDigit()
+                    #endif
 
-                section("AI 요약", content: record.summary)
-                section("전체 전사 내용", content: record.transcript)
+                    VoicePlayerView()
+                    section(record.summary) {
+                        Label("AI 요약", systemImage: "sparkles")
+                            .foregroundStyle(.blue)
+                    }
+                }
+                .padding(.horizontal)
+
+                Divider()
+
+                section(record.transcript) {
+                    Text("전체 전사 내용")
+                }
+                .padding(.horizontal)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal)
             .padding(.bottom)
         }
         .navigationTitle(record.title)
@@ -84,9 +96,9 @@ private struct HistoryDetailView: View {
         #endif
     }
 
-    private func section(_ title: LocalizedStringKey, content: String) -> some View {
+    private func section(_ content: String, @ViewBuilder title: () -> some View) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(title)
+            title()
                 .font(.headline)
                 .accessibilityAddTraits(.isHeader)
             Text(content)
