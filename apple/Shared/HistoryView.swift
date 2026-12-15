@@ -6,25 +6,6 @@ struct HistoryView: View {
     var body: some View {
         NavigationStack {
             List {
-                #if os(iOS)
-                HStack {
-                    Image(systemName: "magnifyingglass")
-                        .foregroundStyle(.secondary)
-                        .accessibilityHidden(true)
-                    TextField("기록 검색", text: $searchText)
-                        .submitLabel(.search)
-                        .autocorrectionDisabled()
-                    if !searchText.isEmpty {
-                        Button("검색어 지우기", systemImage: "xmark.circle.fill") {
-                            searchText = ""
-                        }
-                        .labelStyle(.iconOnly)
-                        .buttonStyle(.borderless)
-                        .tint(.secondary)
-                    }
-                }
-                #endif
-
                 ForEach(Self.days.indices, id: \.self) { offset in
                     let records = Self.days[offset].filter {
                         searchText.isEmpty || $0.title.localizedStandardContains(searchText)
@@ -35,7 +16,7 @@ struct HistoryView: View {
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(record.title)
                                         .font(.body)
-                                    Text("\(record.time) · \(record.duration)")
+                                    Text("\(record.time) · \(Self.durationText(seconds: record.durationSeconds))")
                                         #if os(watchOS)
                                         .font(.caption2)
                                         #else
@@ -53,6 +34,11 @@ struct HistoryView: View {
             .navigationTitle("기록")
             #if os(iOS)
             .navigationBarTitleDisplayMode(.large)
+            .searchable(
+                text: $searchText,
+                placement: .navigationBarDrawer(displayMode: .always),
+                prompt: "기록 검색"
+            )
             .scrollDismissesKeyboard(.immediately)
             #else
             .searchable(text: $searchText, prompt: "기록 검색")
@@ -67,24 +53,32 @@ struct HistoryView: View {
                                          timeZone: .current, calendar: calendar))
     }
 
-    private static let days: [[(title: String, time: String, duration: String)]] = [
+    private static func durationText(seconds: Int) -> String {
+        var parts: [String] = []
+        if seconds >= 3600 { parts.append("\(seconds / 3600)시간") }
+        if seconds >= 60 { parts.append("\(seconds / 60 % 60)분") }
+        parts.append("\(seconds % 60)초")
+        return parts.joined(separator: " ")
+    }
+
+    private static let days: [[(title: String, time: String, durationSeconds: Int)]] = [
         [
-            ("저녁 산책", "19:30", "0시간 42분 18초"),
-            ("프로젝트 작업", "14:10", "2시간 15분 32초"),
-            ("독서", "09:20", "1시간 5분 12초"),
-            ("아침 스트레칭", "07:05", "0시간 12분 45초")
+            ("저녁 산책", "19:30", 42 * 60 + 18),
+            ("프로젝트 작업", "14:10", 2 * 3600 + 15 * 60 + 32),
+            ("독서", "09:20", 1 * 3600 + 5 * 60 + 12),
+            ("아침 스트레칭", "07:05", 12 * 60 + 45)
         ],
         [
-            ("영어 회화", "20:15", "0시간 35분 8초"),
-            ("디자인 시안 정리", "15:40", "1시간 24분 16초"),
-            ("점심 산책", "12:30", "0시간 22분 30초"),
-            ("아침 러닝", "06:50", "0시간 48분 3초")
+            ("영어 회화", "20:15", 35 * 60 + 8),
+            ("디자인 시안 정리", "15:40", 1 * 3600 + 24 * 60 + 16),
+            ("점심 산책", "12:30", 22 * 60 + 30),
+            ("아침 러닝", "06:50", 48 * 60 + 3)
         ],
         [
-            ("독서", "21:00", "0시간 50분 24초"),
-            ("근력 운동", "17:20", "1시간 10분 5초"),
-            ("프로젝트 작업", "10:30", "2시간 8분 40초"),
-            ("아침 산책", "08:10", "0시간 28분 14초")
+            ("독서", "21:00", 50 * 60 + 24),
+            ("근력 운동", "17:20", 1 * 3600 + 10 * 60 + 5),
+            ("프로젝트 작업", "10:30", 2 * 3600 + 8 * 60 + 40),
+            ("아침 산책", "08:10", 28 * 60 + 14)
         ]
     ]
 }
