@@ -7,6 +7,7 @@ struct HistoryRecord: Hashable {
     let seconds: Int
     let summary: String
     let transcript: String
+    var audioURL: URL? = nil
 
     var duration: String {
         var parts: [String] = []
@@ -18,15 +19,19 @@ struct HistoryRecord: Hashable {
 }
 
 extension HistoryRecord {
+    static func dateLabel(_ date: Date) -> String {
+        date.formatted(.verbatim(
+            "\(year: .padded(4))년 \(month: .twoDigits)월 \(day: .twoDigits)일",
+            timeZone: .current, calendar: Calendar(identifier: .gregorian)
+        ))
+    }
+
     static func sampleDays() -> [(date: String, records: [HistoryRecord])] {
         let calendar = Calendar(identifier: .gregorian)
         let today = Date.now
         func dateLabel(_ daysAgo: Int) -> String {
             let date = calendar.date(byAdding: .day, value: -daysAgo, to: today) ?? today
-            return date.formatted(.verbatim(
-                "\(year: .padded(4))년 \(month: .twoDigits)월 \(day: .twoDigits)일",
-                timeZone: .current, calendar: calendar
-            ))
+            return HistoryRecord.dateLabel(date)
         }
 
         let todayLabel = dateLabel(0)

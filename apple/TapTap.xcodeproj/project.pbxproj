@@ -8,23 +8,34 @@
 
 /* Begin PBXBuildFile section */
 		07FFC7804BB360ED1BC06206 /* Shared/Brand.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */; };
-		573E52BD2075E14E51CCF455 /* Shared/SampleVoice.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 9B399BD366C25C47849887AB /* Shared/SampleVoice.m4a */; };
+		14CD35DBDEBFCDE3A2B5C8F1 /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
+		207AFF146DC4303B2FBB4D16 /* Shared/VoicePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */; };
+		21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
 		2256EB9D7CCAE19A3BEFBD03 /* Shared/Brand.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */; };
-		D74444CA75159ACCD2A980DF /* Shared/SampleVoice.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 9B399BD366C25C47849887AB /* Shared/SampleVoice.m4a */; };
 		48AC500B0EEDA289F27E8B9B /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 97B049D4804F5DB7BFA24C20 /* TapTapCore */; };
 		4904BE9382C7AFCBE7DC6227 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
-		14CD35DBDEBFCDE3A2B5C8F1 /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
-		A45B302EEF3728341D65F5A1 /* Shared/HistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */; };
-		DD1251BEE17B0762A20FF9E1 /* Shared/VoicePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */; };
-		8F0CDEE7CBA98B6306ED1141 /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2E122A11A1FA72775F3EB80E /* TapTapCore */; };
-		CF735ADBE2A363D79C8F1DE1 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
-		21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */; };
+		573E52BD2075E14E51CCF455 /* Shared/SampleVoice.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 9B399BD366C25C47849887AB /* Shared/SampleVoice.m4a */; };
+		665D3A6E39DEBE7F796083DE /* RecordingActivity/RecordingActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480B79C02F20D156B877526F /* RecordingActivity/RecordingActivity.swift */; };
 		7B8E4D88C6AB611A43C01ACA /* Shared/HistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */; };
-		207AFF146DC4303B2FBB4D16 /* Shared/VoicePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */; };
+		8F0CDEE7CBA98B6306ED1141 /* TapTapCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2E122A11A1FA72775F3EB80E /* TapTapCore */; };
+		A45B302EEF3728341D65F5A1 /* Shared/HistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */; };
+		BEC5D9B0860931CB866AB916 /* Shared/RecordingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50414F7B74F0BA6BE7BDBA7 /* Shared/RecordingAttributes.swift */; };
+		CF735ADBE2A363D79C8F1DE1 /* Shared/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */; };
 		CFFF27C96089B93150F3553B /* TapTapWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6B805B3E344990B76B16DDE8 /* TapTapWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D74444CA75159ACCD2A980DF /* Shared/SampleVoice.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 9B399BD366C25C47849887AB /* Shared/SampleVoice.m4a */; };
+		DD1251BEE17B0762A20FF9E1 /* Shared/VoicePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */; };
+		E435150CDBD7C41B05DF8486 /* Shared/RecordingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50414F7B74F0BA6BE7BDBA7 /* Shared/RecordingAttributes.swift */; };
+		F52BC00BF13289F3BFE32F05 /* RecordingActivity.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 2C3CFEF2457305C2E7964F1C /* RecordingActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		7F8BB852F3C60F99BC0CFD58 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC76E9F0C0006E8F919E0C51 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7B46836EB1A141DA8BBC33A8;
+			remoteInfo = RecordingActivity;
+		};
 		D799BAE6088A90139B415FCC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = DC76E9F0C0006E8F919E0C51 /* Project object */;
@@ -35,6 +46,17 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		85D28E9180D101095DD1AC55 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F52BC00BF13289F3BFE32F05 /* RecordingActivity.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		883D0293DBAA6DD28DA48B5D /* Embed Watch Content */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -49,14 +71,19 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryView.swift; sourceTree = "<group>"; };
+		2C3CFEF2457305C2E7964F1C /* RecordingActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RecordingActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		390B0C3EFE4B4561D6C1B5ED /* TapTap-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "TapTap-Info.plist"; sourceTree = "<group>"; };
+		480B79C02F20D156B877526F /* RecordingActivity/RecordingActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingActivity/RecordingActivity.swift; sourceTree = "<group>"; };
 		6B805B3E344990B76B16DDE8 /* TapTapWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapTapWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/VoicePlayerView.swift; sourceTree = "<group>"; };
+		9B399BD366C25C47849887AB /* Shared/SampleVoice.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = Shared/SampleVoice.m4a; sourceTree = "<group>"; };
+		A50414F7B74F0BA6BE7BDBA7 /* Shared/RecordingAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/RecordingAttributes.swift; sourceTree = "<group>"; };
 		ADB21F921E40CAB7717F8A6D /* TapTap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapTap.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/MainTabView.swift; sourceTree = "<group>"; };
-		03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryView.swift; sourceTree = "<group>"; };
-		DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryRecord.swift; sourceTree = "<group>"; };
-		8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/VoicePlayerView.swift; sourceTree = "<group>"; };
 		D339B677386F29DB45353BD9 /* Shared/Brand.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Shared/Brand.xcassets; sourceTree = "<group>"; };
-		9B399BD366C25C47849887AB /* Shared/SampleVoice.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = Shared/SampleVoice.m4a; sourceTree = "<group>"; };
+		D4ED81A25384B137B4CDB243 /* RecordingActivity-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "RecordingActivity-Info.plist"; sourceTree = "<group>"; };
+		DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/HistoryRecord.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -98,6 +125,10 @@
 				44E857D77F56A56E84A7DA35 /* TapTap */,
 				8A57B23E1883B8508395014F /* TapTapWatch */,
 				B136F80DEBDDA6C2E6987580 /* Shared/MainTabView.swift */,
+				480B79C02F20D156B877526F /* RecordingActivity/RecordingActivity.swift */,
+				A50414F7B74F0BA6BE7BDBA7 /* Shared/RecordingAttributes.swift */,
+				D4ED81A25384B137B4CDB243 /* RecordingActivity-Info.plist */,
+				390B0C3EFE4B4561D6C1B5ED /* TapTap-Info.plist */,
 				03BB706BD2E10FBD6D007CAE /* Shared/HistoryView.swift */,
 				DA7E3FEF7F22A988CB032D13 /* Shared/HistoryRecord.swift */,
 				8B3204286A254345B8D38AB9 /* Shared/VoicePlayerView.swift */,
@@ -112,6 +143,7 @@
 			children = (
 				6B805B3E344990B76B16DDE8 /* TapTapWatch.app */,
 				ADB21F921E40CAB7717F8A6D /* TapTap.app */,
+				2C3CFEF2457305C2E7964F1C /* RecordingActivity.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -142,6 +174,21 @@
 			productReference = 6B805B3E344990B76B16DDE8 /* TapTapWatch.app */;
 			productType = "com.apple.product-type.application";
 		};
+		7B46836EB1A141DA8BBC33A8 /* RecordingActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2DD2436496F9B361F0760CE4 /* Build configuration list for PBXNativeTarget "RecordingActivity" */;
+			buildPhases = (
+				7DB83D73CBE96F29C847D8AD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RecordingActivity;
+			productName = RecordingActivity;
+			productReference = 2C3CFEF2457305C2E7964F1C /* RecordingActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		F6EB94846B2885B38181C4EE /* TapTap */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 47273DAE778BB5AEEE2B4E11 /* Build configuration list for PBXNativeTarget "TapTap" */;
@@ -150,11 +197,13 @@
 				64378B5622CBC42E830B8E69 /* Frameworks */,
 				62014102880ED52E5C9CF368 /* Resources */,
 				883D0293DBAA6DD28DA48B5D /* Embed Watch Content */,
+				85D28E9180D101095DD1AC55 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				E9FAD0C6CD43534327C0AF90 /* PBXTargetDependency */,
+				09578B2620DBD778207ECC6E /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				44E857D77F56A56E84A7DA35 /* TapTap */,
@@ -192,6 +241,7 @@
 			targets = (
 				F6EB94846B2885B38181C4EE /* TapTap */,
 				733D351C39CF600B57E03251 /* TapTapWatch */,
+				7B46836EB1A141DA8BBC33A8 /* RecordingActivity */,
 			);
 		};
 /* End PBXProject section */
@@ -229,6 +279,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7DB83D73CBE96F29C847D8AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEC5D9B0860931CB866AB916 /* Shared/RecordingAttributes.swift in Sources */,
+				665D3A6E39DEBE7F796083DE /* RecordingActivity/RecordingActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A7A7BA973E69A0493E667337 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -237,12 +296,18 @@
 				21A41A68667E3A5E62C9CFAE /* Shared/HistoryView.swift in Sources */,
 				7B8E4D88C6AB611A43C01ACA /* Shared/HistoryRecord.swift in Sources */,
 				207AFF146DC4303B2FBB4D16 /* Shared/VoicePlayerView.swift in Sources */,
+				E435150CDBD7C41B05DF8486 /* Shared/RecordingAttributes.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		09578B2620DBD778207ECC6E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7B46836EB1A141DA8BBC33A8 /* RecordingActivity */;
+			targetProxy = 7F8BB852F3C60F99BC0CFD58 /* PBXContainerItemProxy */;
+		};
 		E9FAD0C6CD43534327C0AF90 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 733D351C39CF600B57E03251 /* TapTapWatch */;
@@ -258,7 +323,8 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "녹음 버튼을 누르면 음성을 녹음하기 위해 마이크를 사용합니다.";
+				INFOPLIST_FILE = "TapTap-Info.plist";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "앱이나 동작 버튼으로 녹음을 시작하면 마이크를 사용합니다. 녹음 파일과 전사문은 기기에 저장됩니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
@@ -278,7 +344,8 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "녹음 버튼을 누르면 음성을 녹음하기 위해 마이크를 사용합니다.";
+				INFOPLIST_FILE = "TapTap-Info.plist";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "앱이나 동작 버튼으로 녹음을 시작하면 마이크를 사용합니다. 녹음 파일과 전사문은 기기에 저장됩니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
@@ -343,21 +410,61 @@
 			};
 			name = Debug;
 		};
+		B9E57706C8B475CA38938D63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "RecordingActivity-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = TapTap;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TAPTAP_IOS_BUNDLE_ID).RecordingActivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
 		BFD315016DE16320F7E2120C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KTGYAM53PK;
 				ENABLE_TESTABILITY = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "TapTap(dev)";
 				ONLY_ACTIVE_ARCH = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_STRICT_CONCURRENCY = complete;
-				DEVELOPMENT_TEAM = KTGYAM53PK;
 				TAPTAP_IOS_BUNDLE_ID = tech.jihyuk.taptap.dev;
 			};
 			name = Debug;
+		};
+		FBBEA62F1EC95DC8E21A82FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "RecordingActivity-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = TapTap;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TAPTAP_IOS_BUNDLE_ID).RecordingActivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
@@ -367,6 +474,15 @@
 			buildConfigurations = (
 				BFD315016DE16320F7E2120C /* Debug */,
 				1D8C0C6B1D22EA8C7669B263 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2DD2436496F9B361F0760CE4 /* Build configuration list for PBXNativeTarget "RecordingActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9E57706C8B475CA38938D63 /* Debug */,
+				FBBEA62F1EC95DC8E21A82FB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

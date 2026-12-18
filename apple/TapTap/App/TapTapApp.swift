@@ -2,9 +2,15 @@ import SwiftUI
 
 @main
 struct TapTapApp: App {
+    @State private var hasContinued = false
+
     var body: some Scene {
         WindowGroup {
-            MainTabView()
+            if hasContinued {
+                MainTabView()
+            } else {
+                OnboardingView { hasContinued = true }
+            }
         }
     }
 }

@@ -2,7 +2,8 @@ import SwiftUI
 
 struct MainTabView: View {
     #if os(iOS)
-    @State private var recording = RecordingSession()
+    @Environment(\.scenePhase) private var scenePhase
+    private let recording = RecordingSession.shared
     #endif
 
     var body: some View {
@@ -22,6 +23,9 @@ struct MainTabView: View {
             RecordingBar(session: recording)
         }
         .environment(recording)
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            if phase == .active { recording.history.retryFailed() }
+        }
         #elseif os(watchOS)
         .tabViewStyle(.page)
         #endif

@@ -2,6 +2,7 @@ import AVFAudio
 import SwiftUI
 
 struct VoicePlayerView: View {
+    let audioURL: URL?
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.colorScheme) private var colorScheme
     #if os(iOS)
@@ -49,9 +50,13 @@ struct VoicePlayerView: View {
         #endif
         .task {
             guard player == nil else { return }
-            if let url = Bundle.main.url(forResource: "SampleVoice", withExtension: "m4a") {
+            if let url = audioURL ?? Bundle.main.url(forResource: "SampleVoice", withExtension: "m4a") {
                 player = try? AVAudioPlayer(contentsOf: url)
-                levels = await Self.sampleLevels.value
+                if audioURL == nil {
+                    levels = await Self.sampleLevels.value
+                } else {
+                    levels = await Self.waveformLevels(url)
+                }
             }
         }
         .onDisappear { pause() }
@@ -127,23 +132,34 @@ struct VoicePlayerView: View {
 
     // All sample records use the same short mono clip. Decode it once off the main actor.
     private static let sampleLevels = Task.detached(priority: .utility) { () -> [CGFloat] in
-        guard let url = Bundle.main.url(forResource: "SampleVoice", withExtension: "m4a"),
-              let file = try? AVAudioFile(forReading: url),
-              let buffer = AVAudioPCMBuffer(pcmFormat: file.processingFormat,
-                                           frameCapacity: AVAudioFrameCount(file.length)),
-              (try? file.read(into: buffer)) != nil,
-              let samples = buffer.floatChannelData?[0] else { return [] }
+        guard let url = Bundle.main.url(forResource: "SampleVoice", withExtension: "m4a") else { return [] }
+        return await waveformLevels(url)
+    }
 
-        let length = Int(buffer.frameLength)
-        let strideSize = max(1, length / 512)
-        let levels = stride(from: 0, to: length, by: strideSize).map { first in
-            let end = min(first + strideSize, length)
-            var power: Float = 0
-            for index in first..<end {
+    @concurrent
+    private static func waveformLevels(_ url: URL) async -> [CGFloat] {
+        guard let file = try? AVAudioFile(forReading: url),
+              let buffer = AVAudioPCMBuffer(pcmFormat: file.processingFormat, frameCapacity: 8192)
+        else { return [] }
+
+        // Bound memory even for hour-long recordings.
+        let strideSize = max(1, Int(file.length) / 512)
+        var levels: [CGFloat] = []
+        var power: Float = 0
+        var count = 0
+        while !Task.isCancelled, (try? file.read(into: buffer)) != nil, buffer.frameLength > 0,
+              let samples = buffer.floatChannelData?[0] {
+            for index in 0..<Int(buffer.frameLength) {
                 power += samples[index] * samples[index]
+                count += 1
+                if count == strideSize {
+                    levels.append(CGFloat((power / Float(count)).squareRoot()))
+                    count = 0
+                    power = 0
+                }
             }
-            return CGFloat((power / Float(end - first)).squareRoot())
         }
+        if count > 0 { levels.append(CGFloat((power / Float(count)).squareRoot())) }
         let maximum = levels.max() ?? 0
         return maximum > 0 ? levels.map { $0 / maximum } : levels
     }
