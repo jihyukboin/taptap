@@ -196,6 +196,7 @@
 				A7A7BA973E69A0493E667337 /* Sources */,
 				64378B5622CBC42E830B8E69 /* Frameworks */,
 				62014102880ED52E5C9CF368 /* Resources */,
+				AC879D76B8C34B8DA95301F7 /* Configure login site */,
 				883D0293DBAA6DD28DA48B5D /* Embed Watch Content */,
 				85D28E9180D101095DD1AC55 /* Embed App Extensions */,
 			);
@@ -266,6 +267,22 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		AC879D76B8C34B8DA95301F7 /* Configure login site */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			name = "Configure login site";
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SiteURL.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nsite=\"${SITE_URL:-}\"\nenv_file=\"$SRCROOT/../web/.env.local\"\nif [ \"$CONFIGURATION\" = Debug ] && [ -z \"$site\" ] && [ -f \"$env_file\" ]; then\n    site=$(sed -n 's/^SITE_URL=//p' \"$env_file\" | head -1 | tr -d \"\\\"'\\r\")\nfi\nprintf '%s' \"${site:-https://taptap.jihyuk.tech}\" > \"$SCRIPT_OUTPUT_FILE_0\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3C2A7050FA3FE78B30B232BF /* Sources */ = {

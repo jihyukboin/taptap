@@ -1,6 +1,11 @@
+import AuthenticationServices
 import SwiftUI
 
 struct OnboardingView: View {
+    @Environment(\.webAuthenticationSession) private var webAuthenticationSession
+    @State private var isOpeningLogin = false
+    @State private var showLoginError = false
+
     let continueWithoutLogin: () -> Void
 
     var body: some View {
@@ -18,12 +23,13 @@ struct OnboardingView: View {
             Spacer()
 
             VStack(spacing: 12) {
-                Button {} label: {
+                Button {
+                    Task { await openLogin() }
+                } label: {
                     Text("로그인/회원가입")
                         .frame(maxWidth: .infinity, minHeight: 56)
                         .foregroundStyle(.white)
                 }
-                .disabled(true)
                 .background(.white.opacity(0.13), in: Capsule())
 
                 Button(action: continueWithoutLogin) {
@@ -33,6 +39,7 @@ struct OnboardingView: View {
                         .background(Color(red: 0.84, green: 1, blue: 0), in: Capsule())
                 }
             }
+            .disabled(isOpeningLogin)
             .buttonStyle(.plain)
             .font(.headline)
             .frame(maxWidth: 440)
@@ -42,5 +49,33 @@ struct OnboardingView: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color.black.ignoresSafeArea())
         .preferredColorScheme(.dark)
+        .alert("로그인 화면을 열 수 없습니다", isPresented: $showLoginError) {
+            Button("확인", role: .cancel) {}
+        }
+    }
+
+    private func openLogin() async {
+        guard !isOpeningLogin else { return }
+        isOpeningLogin = true
+        defer { isOpeningLogin = false }
+
+        do {
+            guard let file = Bundle.main.url(forResource: "SiteURL", withExtension: "txt"),
+                  let site = URL(string: try String(contentsOf: file, encoding: .utf8)),
+                  let scheme = Bundle.main.bundleIdentifier else {
+                showLoginError = true
+                return
+            }
+
+            _ = try await webAuthenticationSession.authenticate(
+                using: site.appending(path: "login"),
+                callback: .customScheme(scheme),
+                additionalHeaderFields: [:]
+            )
+        } catch ASWebAuthenticationSessionError.canceledLogin {
+            return
+        } catch {
+            showLoginError = true
+        }
     }
 }
