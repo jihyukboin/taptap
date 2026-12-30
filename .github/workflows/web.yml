@@ -83,19 +83,25 @@ jobs:
       name: production
       url: https://taptap.jihyuk.tech
     steps:
-      - name: Deploy to OCI
+      - name: Deploy to jihyuk-main /opt/services/taptap
         env:
+          HOST: ${{ vars.MAIN_OCI_HOST }}
+          PRIVATE_KEY: ${{ secrets.MAIN_DEPLOY_KEY }}
+          KNOWN_HOSTS: ${{ secrets.MAIN_KNOWN_HOSTS }}
           DIGEST: ${{ needs.publish.outputs.digest }}
           TOKEN: ${{ github.token }}
-          HOST: ${{ secrets.OCI_HOST }}
-          KEY: ${{ secrets.OCI_SSH_PRIVATE_KEY }}
-          HOST_KEYS: ${{ secrets.OCI_KNOWN_HOSTS }}
         run: |
+          set -euo pipefail
           umask 077
-          trap 'rm -f key hosts' EXIT
-          printf '%s\n' "$KEY" > key
-          printf '%s\n' "$HOST_KEYS" > hosts
-          printf '%s\n' "$DIGEST" "$TOKEN" | ssh -T -i key -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=hosts "taptap@$HOST"
+          key="$RUNNER_TEMP/deploy-key"
+          hosts="$RUNNER_TEMP/known-hosts"
+          trap 'rm -f "$key" "$hosts"' EXIT
+          printf '%s\n' "$PRIVATE_KEY" > "$key"
+          printf '%s\n' "$KNOWN_HOSTS" > "$hosts"
+          {
+            printf '%s\n' "$GITHUB_SHA"
+            printf '%s\n' "$DIGEST" "$GITHUB_ACTOR" "$TOKEN"
+          } | ssh -T -i "$key" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$hosts" "deploy-taptap@$HOST"
       - name: Check public site
         env:
           SITE_URL: ${{ vars.SITE_URL }}

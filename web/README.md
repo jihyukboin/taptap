@@ -13,5 +13,4 @@
 로컬에서는 `web/.env.local`에 `SITE_URL=http://localhost:3000`을 설정합니다.
 운영 빌드는 GitHub Actions의 production 환경 변수 `SITE_URL`을 사용합니다.
 웹 관련 변경을 main에 병합하면 ARM64 이미지를 GHCR에 게시하고 OCI에서 해당 digest를 배포합니다.
-서버의 `/opt/taptap/compose.yaml`과 `deploy.sh`는 관리자 소유입니다.
-`ops/web/`의 두 파일을 변경할 때는 서버에도 직접 동기화해야 합니다.
+서버가 `/opt/services/taptap/compose.yaml`을 관리합니다. 배포 전용 키는 TapTap의 이미지 교체만 허용합니다.
